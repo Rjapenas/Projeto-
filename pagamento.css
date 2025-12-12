@@ -1,0 +1,187 @@
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        main {
+            padding: 30px;
+            color: #000;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .form-pagamento {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-pagamento label {
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .form-pagamento input,
+        .form-pagamento select {
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+            font-size: 16px;
+        }
+
+        .form-pagamento button {
+            margin-top: 20px;
+            padding: 12px;
+            background: #905cf0;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 17px;
+        }
+
+        header h1 {
+            text-align: center;
+            padding: 20px;
+            background: #905cf0;
+            color: white;
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        #btnVoltar {
+            margin-top: 15px;
+            padding: 10px;
+            background: #ccc;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .area-cartao {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+            padding: 10px;
+            background: #fff;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        .area-cartao label {
+            font-weight: bold;
+        }
+
+/* Tablets e telas médias */
+@media (max-width: 768px) {
+
+    main {
+        padding: 20px;
+        max-width: 500px;
+    }
+
+    header h1 {
+        font-size: 28px;
+        padding: 15px;
+    }
+
+    .form-pagamento input,
+    .form-pagamento select {
+        font-size: 15px;
+        padding: 9px;
+    }
+
+    .form-pagamento button {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    #btnVoltar {
+        padding: 9px;
+        font-size: 15px;
+    }
+
+    .area-cartao {
+        gap: 10px;
+        padding: 12px;
+    }
+}
+
+/* Smartphones padrão */
+@media (max-width: 480px) {
+
+    main {
+        padding: 15px;
+        max-width: 90%;
+    }
+
+    header h1 {
+        font-size: 24px;
+        padding: 12px;
+    }
+
+    .form-pagamento label {
+        font-size: 15px;
+    }
+
+    .form-pagamento input,
+    .form-pagamento select {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .form-pagamento button {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    #btnVoltar {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .area-cartao {
+        padding: 10px;
+        gap: 8px;
+    }
+}
+
+/* Smartphones muito pequenos */
+@media (max-width: 360px) {
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .form-pagamento label {
+        font-size: 14px;
+    }
+
+    .form-pagamento input,
+    .form-pagamento select {
+        font-size: 13px;
+        padding: 7px;
+    }
+
+    .form-pagamento button {
+        font-size: 14px;
+        padding: 9px;
+    }
+
+    #btnVoltar {
+        font-size: 13px;
+        padding: 7px;
+    }
+
+    .area-cartao {
+        gap: 7px;
+        padding: 8px;
+    }
+}
